@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIKE - Masculino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>NIKE MASCULINOS</h1>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="feminino.html">Feminino</a>
+        </nav>
+    </header>
+
+
+    <main>
+        <h1><section id="Masculino"> Masculino</h1>
+       
+        <section class="categorias">
+            <h2>Categorias</h2>
+            <div class="categoria-lista">
+                <div class="categoria">Air Force 1</div>
+
+
+                <img src="dunk low.png " alt="Logo" height="200">
+
+
+                <div class="categoria">Dunk</div>
+
+
+                <img src="dunkverdadeiro.png " alt="Logo" height="200">
+
+
+                <div class="categoria">Air Jordan 1</div>
+
+
+                <img src="jordan.png " alt="Logo" height="200">
+
+
+                <div class="categoria">Air Max</div>
+
+
+                <img src="airmax.png " alt="Logo" height="200">
+            </div>
+        </section>
+
+
+        <section class="produtos">
+            <h2>Air Force 1</h2>
+            <div class="produto-lista">
+                <div class="produto">
+                    <h3>Nike Dunk Low Grey</h3>
+                    <img src="dunkverdadeiro.png " alt="Logo" height="200">
+                    <p class="preco">R$ 899,99</p>
+                     <button><a href="compra.html">COMPRAR</a> </button>
+
+
+                   
+                </div>
+                <div class="produto">
+                    <h3>Nike Dunk Low Panda</h3>
+                    <img src="dunk low panda.avif " alt="Logo" height="200">
+                    <p class="preco">R$ 799,99</p>
+                     <button><a href="compra2.html">COMPRAR</a> </button>
+
+
+                </div>
+                <div class="produto">
+                    <h3>Nike Dunk Low Red</h3>
+                    <img src="dunk low red.avif " alt="Logo" height="200">
+                    <p class="preco">R$ 599,99</p>
+                     <button><a href="compra3.html">COMPRAR</a> </button>
+                   
+                </div>
+            </div>
+        </section>
+
+
+       
+    </main>
+<style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f; 
+    color: #f5f5f5; 
+    line-height: 1.6;
+}
+
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #222;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #f5f5f5;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff0000; 
+}
+
+
+main {
+    padding: 2rem;
+}
+
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #ff0000; 
+}
+
+
+.categorias {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0px 0px 15px rgba(255, 204, 0, 0.1);
+}
+
+.categoria-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.categoria {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    color: #fff;
+}
+
+
+.produtos {
+    margin-top: 2rem;
+}
+
+.produto-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+
+.produto {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0px 0px 15px rgba(255, 204, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.produto h3 {
+    color: #ff0000;
+    margin-bottom: 0.5rem;
+}
+
+.preco {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #f5f5f5;
+    margin: 0.8rem 0;
+}
+
+
+button {
+    background: #ff0000;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e60000;
+}
+
+button a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+}
+
+</style>
